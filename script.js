@@ -6,9 +6,9 @@ const games = [
     link: "games/legend-of-zaruto/play.html"
   },
   {
-    title: "Undecided title",
-    image: "assets/comingsoon.jpg",
-    tags: "Unity · Mobile · Single Player",
+    title: "Apollo Protocol",
+    image: "apolloprotocol_ItchIoCover.png",
+    tags: "Unity · Desktop · Single Player",
     link: "https://your-game-link.com"
   },
   {
