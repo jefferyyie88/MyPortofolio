@@ -68,15 +68,15 @@
         </li>
         <li>
           <h3>Interactable objects</h3>
-          <p>I created all the interactable objects in the facility, including those that change the player’s resource levels and the trigger that starts the boss chase.</p>
+          <p>I created all the interactable objects in the game, including those that change the player’s resource levels and the trigger that starts the boss chase. I Design all the variable of player to keep it into player controller , and player controller are the one to control player respawn and store most of its variable. </p>
         </li>
         <li>
           <h3>Obstacle movement</h3>
-          <p>I programmed obstacles to swing back and forth, spin in place, or spin while moving. The last pattern asks players to watch both the obstacle’s position and its rotation as they time a jump.</p>
+          <p>I programmed obstacles to swing back and forth, spin in place, or spin while moving. Using unity rigidbody for moving and rotation for each object. Killing player is also using unity trigger collision system.</p>
         </li>
         <li>
           <h3>Ice physics</h3>
-          <p>I made the robot slide on icy floors. Players have to account for the extra stopping distance as they approach a platform’s edge.</p>
+          <p>I made the robot slide on icy floors by detecting the color of the tile below the player and tweek the player movement.</p>
         </li>
         <li>
           <h3>Level design</h3>
@@ -84,15 +84,15 @@
         </li>
         <li>
           <h3>Unity Tilemap</h3>
-          <p>I used Unity’s built-in Tilemap system to draw the floors, walls, and platforms that make up the level.</p>
+          <p>I used Unity’s built-in Tilemap system to draw the floors, walls, and platforms that make up the level. I use tilerule for automatically draw which block without choosing what tile i want to draw and put it on tile palette to start drawing.</p>
         </li>
         <li>
-          <h3>Splatter system</h3>
-          <p>I built the system that changes a tile’s color when a splash hits it. As neighboring tiles change color, the outline of a wall or floor emerges, giving the player a way to judge the next jump.</p>
+          <h3>Splatter Effect</h3>
+          <p>I programmed an object that able to changes a tile’s color it hits the tiles. The main mechanics of the game where when player died it will spawn the object and color the tiles that it hits.</p>
         </li>
       </ol>
     </section>
-    <a href="https://uowmgames.itch.io/" target="_blank" rel="noopener">Visit UOWM Games on itch.io ↗</a>
+    <a href="https://uowmgames.itch.io/" target="_blank" rel="noopener">Play the games On itch.io</a>
   </main>
 </body>
 </html>
