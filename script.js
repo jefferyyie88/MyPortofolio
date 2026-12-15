@@ -9,7 +9,7 @@ const games = [
     title: "Apollo Protocol",
     image: "assets/apolloprotocol.png",
     tags: "Unity · Desktop · Single Player",
-    link: "games/ApolloProtocol/play.html"
+    link: "games/ApolloProtocol/index.html"
   },
   {
     title: "Undecided title",
