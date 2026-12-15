@@ -7,9 +7,9 @@ const games = [
   },
   {
     title: "Apollo Protocol",
-    image: "apolloprotocol_ItchIoCover.png",
+    image: "assets/apolloprotocol.png",
     tags: "Unity · Desktop · Single Player",
-    link: "https://your-game-link.com"
+    link: "games/ApolloProtocol/play.html"
   },
   {
     title: "Undecided title",

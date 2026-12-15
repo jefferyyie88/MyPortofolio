@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apollo Protocol | Game Development Portfolio</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #111; color: white; font-family: Arial, sans-serif; }
+    main { width: min(900px, 92%); margin: 32px auto 48px; text-align: center; }
+    .media { display: grid; gap: 18px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    figure {
+      margin: 0; position: relative; aspect-ratio: 16 / 9;
+      background: #151e28; border: 1px solid #304054;
+      border-radius: 9px; overflow: hidden; display: grid; place-items: center;
+    }
+    figure:first-child { grid-column: 1 / -1; background: linear-gradient(135deg, #192f41, #101822); }
+    img, video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #000; }
+    figcaption { font-size: 16px; color: #baeaff; }
+    strong { display: block; color: white; font-size: clamp(26px, 6vw, 58px); letter-spacing: -.04em; margin-bottom: 10px; }
+    a { display: inline-block; margin-top: 26px; background: #0af; color: #07121b;
+        padding: 14px 22px; border-radius: 6px; font-weight: bold; text-decoration: none; }
+    a:hover, a:focus-visible { background: #70d9ff; }
+    .details { text-align: left; max-width: 780px; margin: 44px auto 0; }
+    h1 { font-size: clamp(34px, 6vw, 48px); letter-spacing: -.04em; margin: 0 0 12px; }
+    h2 { font-size: 28px; margin: 36px 0 10px; }
+    h3 { font-size: 20px; margin: 0 0 6px; }
+    p { font-size: 17px; line-height: 1.65; color: #d1d8df; margin: 0 0 14px; }
+    ol { padding: 0; margin: 24px 0 0; list-style: none; counter-reset: item; }
+    li { position: relative; border-top: 1px solid #343d46; padding: 20px 0 20px 46px; counter-increment: item; }
+    li::before { content: counter(item, decimal-leading-zero); position: absolute; left: 0; color: #62ceff; font: bold 17px/24px monospace; }
+    li p { margin: 0; }
+    @media (max-width: 680px) {
+      .media { grid-template-columns: 1fr; gap: 14px; }
+      main { margin-top: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <main aria-label="Apollo Protocol">
+    <div class="media">
+      <figure>
+        <figcaption><strong>Apollo Protocol</strong>Cover image</figcaption>
+        <img src="assets/image.png" alt="Apollo Protocol cover" onerror="this.hidden=true">
+      </figure>
+      <figure>
+        <figcaption>▶ &nbsp; Video 1</figcaption>
+        <video src="assets/video1.mp4" controls playsinline preload="metadata"
+               aria-label="Apollo Protocol video 1" onerror="this.hidden=true"></video>
+      </figure>
+      <figure>
+        <figcaption>▶ &nbsp; Video 2</figcaption>
+        <video src="assets/video2.mp4" controls playsinline preload="metadata"
+               aria-label="Apollo Protocol video 2" onerror="this.hidden=true"></video>
+      </figure>
+    </div>
+    <section class="details">
+      <h1>Apollo Protocol</h1>
+      <p>Apollo Protocol is a 2D exploration platformer built in Unity. You play as a blind robot navigating a facility by painting walls and floors with heat and coolant from your own body.</p>
+      <p>Each splash reveals part of the room. Paint the floor ahead to find the edge of a platform, then look for a safe place to land. Some objects react differently depending on whether you hit them with heat or coolant.</p>
+
+      <h2>My contributions</h2>
+      <p>I worked on gameplay programming and level design as part of the five-person team at Nevalyashka Studio.</p>
+      <ol>
+        <li>
+          <h3>Cutscenes</h3>
+          <p>I created a typewriter effect for the opening cutscene that reveals the text one character at a time. For the boss introduction, I timed the camera movements and added screen shake to emphasize the reveal.</p>
+        </li>
+        <li>
+          <h3>Interactable objects</h3>
+          <p>I created all the interactable objects in the facility, including those that change the player’s resource levels and the trigger that starts the boss chase.</p>
+        </li>
+        <li>
+          <h3>Obstacle movement</h3>
+          <p>I programmed obstacles to swing back and forth, spin in place, or spin while moving. The last pattern asks players to watch both the obstacle’s position and its rotation as they time a jump.</p>
+        </li>
+        <li>
+          <h3>Ice physics</h3>
+          <p>I made the robot slide on icy floors. Players have to account for the extra stopping distance as they approach a platform’s edge.</p>
+        </li>
+        <li>
+          <h3>Level design</h3>
+          <p>I designed the layout of the facility, created objects for the level, and placed platforms and obstacles along the player’s route.</p>
+        </li>
+        <li>
+          <h3>Unity Tilemap</h3>
+          <p>I used Unity’s built-in Tilemap system to draw the floors, walls, and platforms that make up the level.</p>
+        </li>
+        <li>
+          <h3>Splatter system</h3>
+          <p>I built the system that changes a tile’s color when a splash hits it. As neighboring tiles change color, the outline of a wall or floor emerges, giving the player a way to judge the next jump.</p>
+        </li>
+      </ol>
+    </section>
+    <a href="https://uowmgames.itch.io/" target="_blank" rel="noopener">Visit UOWM Games on itch.io ↗</a>
+  </main>
+</body>
+</html>
